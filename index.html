@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Lámpara de Manivela</title>
+<title>Microgeneración eléctrica manual — Grupo 4</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
 
@@ -32,27 +32,27 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
 .slide.scroll{overflow-y:auto}
 
 #navbar{height:0;padding-top:env(safe-area-inset-bottom,0px);height:calc(48px + env(safe-area-inset-bottom,0px));background:var(--bg2);border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding-left:20px;padding-right:20px;flex-shrink:0}
-.nav-btn{background:var(--bg3);border:1px solid var(--border);color:var(--text);padding:6px 18px;border-radius:6px;cursor:pointer;font-family:var(--font);font-size:14px;font-weight:600;transition:all .15s}
+.nav-btn{background:var(--bg3);border:1px solid var(--border);color:var(--text);padding:6px 18px;border-radius:6px;cursor:pointer;font-family:var(--font);font-size:18px;font-weight:600;transition:all .15s}
 .nav-btn:hover{background:var(--border)}
 .nav-dots{display:flex;gap:6px;align-items:center}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--border);cursor:pointer;transition:all .2s}
 .dot.active{background:var(--amber);width:22px;border-radius:4px}
 .dot.done{background:var(--green);opacity:.5}
-.nav-info{font-size:13px;color:var(--muted);font-family:var(--font-mono)}
+.nav-info{font-size:17px;color:var(--muted);font-family:var(--font-mono)}
 
-.slide-tag{font-size:13px;color:var(--amber);letter-spacing:3px;text-transform:uppercase;margin-bottom:8px;font-family:var(--font-title);font-weight:600}
-.slide-title{font-family:var(--font-title);font-size:32px;font-weight:700;color:var(--text);margin-bottom:18px;line-height:1.15;text-wrap:balance}
+.slide-tag{font-size:17px;color:var(--amber);letter-spacing:3px;text-transform:uppercase;margin-bottom:8px;font-family:var(--font-title);font-weight:600}
+.slide-title{font-family:var(--font-title);font-size:42px;font-weight:700;color:var(--text);margin-bottom:18px;line-height:1.15;text-wrap:balance}
 
 .amber{color:var(--amber)} .blue{color:var(--blue)} .green{color:var(--green)} .red{color:var(--red)} .violet{color:var(--violet)} .muted{color:var(--muted)} .mono{font-family:var(--font-mono)}
 
 .card{background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:16px}
-.badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:12px;font-weight:700;font-family:var(--font-title);letter-spacing:.3px}
+.badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:16px;font-weight:700;font-family:var(--font-title);letter-spacing:.3px}
 .badge-warn{background:#f5a62322;border:1px solid #f5a62355;color:var(--amber)}
 .badge-danger{background:#f2564a22;border:1px solid #f2564a55;color:var(--red)}
 .badge-ok{background:#3ecf8e22;border:1px solid #3ecf8e55;color:var(--green)}
 .badge-blue{background:#4fa3ff22;border:1px solid #4fa3ff55;color:var(--blue)}
 
-.btn{background:var(--bg3);border:1px solid var(--border);color:var(--text);padding:8px 16px;border-radius:8px;cursor:pointer;font-family:var(--font);font-size:14px;font-weight:600;transition:all .15s}
+.btn{background:var(--bg3);border:1px solid var(--border);color:var(--text);padding:8px 16px;border-radius:8px;cursor:pointer;font-family:var(--font);font-size:18px;font-weight:600;transition:all .15s}
 .btn:hover{background:var(--border)}
 .btn.primary{background:#f5a62322;border-color:var(--amber);color:var(--amber)}
 .btn.primary:hover{background:#f5a62344}
@@ -60,7 +60,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
 .btn:disabled{opacity:.45;cursor:default}
 
 /* eyebrow / member chips */
-.byline-chip{background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:5px 12px;font-size:13px;font-family:var(--font-mono);color:var(--text)}
+.byline-chip{background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:5px 12px;font-size:17px;font-family:var(--font-mono);color:var(--text)}
 
 /* ===== SLIDE 1 PORTADA ===== */
 #s1{padding:0}
@@ -69,28 +69,28 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
 /* ===== SLIDE 2 PROBLEMATICA ===== */
 .prob-wrap{display:flex;flex-direction:column;gap:14px;flex:1;min-height:0}
 .prob-context{background:var(--bg3);border:1px solid var(--border);border-left:4px solid var(--amber);border-radius:10px;padding:18px 22px}
-.prob-eyebrow{font-size:12px;color:var(--amber);text-transform:uppercase;letter-spacing:2px;margin-bottom:8px;font-weight:700;font-family:var(--font-title)}
-.prob-body{font-size:15px;color:var(--text);line-height:1.6}
+.prob-eyebrow{font-size:16px;color:var(--amber);text-transform:uppercase;letter-spacing:2px;margin-bottom:8px;font-weight:700;font-family:var(--font-title)}
+.prob-body{font-size:20px;color:var(--text);line-height:1.6}
 .prob-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:1;min-height:0}
 .prob-card{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:6px}
-.prob-card .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
-.prob-card .v{font-size:15px;line-height:1.5;color:var(--text)}
-.prob-question{background:#4fa3ff11;border:1px solid #4fa3ff44;border-radius:10px;padding:16px 20px;font-size:16px;line-height:1.5;color:var(--text)}
+.prob-card .k{font-size:16px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+.prob-card .v{font-size:20px;line-height:1.5;color:var(--text)}
+.prob-question{background:#4fa3ff11;border:1px solid #4fa3ff44;border-radius:10px;padding:16px 20px;font-size:21px;line-height:1.5;color:var(--text)}
 .prob-question strong{color:var(--blue)}
 
 /* ===== SLIDE 3 ANTECEDENTES ===== */
 .ante-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;flex:1;min-height:0;overflow-y:auto}
 .ante-card{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px}
-.ante-flag{font-size:11px;color:var(--amber);text-transform:uppercase;letter-spacing:1px;font-weight:700}
-.ante-auth{font-size:14px;font-weight:700;color:var(--text);font-family:var(--font-title)}
-.ante-desc{font-size:13px;color:var(--muted);line-height:1.5;flex:1}
+.ante-flag{font-size:14px;color:var(--amber);text-transform:uppercase;letter-spacing:1px;font-weight:700}
+.ante-auth{font-size:18px;font-weight:700;color:var(--text);font-family:var(--font-title)}
+.ante-desc{font-size:17px;color:var(--muted);line-height:1.5;flex:1}
 
 /* ===== SLIDE 4 OBJETIVOS ===== */
 .obj-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:1;min-height:0;overflow-y:auto}
 .obj-general{grid-column:span 2;background:var(--bg3);border:1px solid var(--border);border-left:4px solid var(--amber);border-radius:10px;padding:16px 20px}
 .obj-card{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
-.obj-num{font-size:11px;color:var(--blue);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:5px;font-weight:700;font-family:var(--font-title)}
-.obj-text{font-size:14px;color:var(--text);line-height:1.5}
+.obj-num{font-size:14px;color:var(--blue);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:5px;font-weight:700;font-family:var(--font-title)}
+.obj-text{font-size:18px;color:var(--text);line-height:1.5}
 
 /* ===== SLIDE 5 ALCANCE ===== */
 .scope-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;flex:1;min-height:0}
@@ -98,28 +98,28 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
 .scope-item{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:14px}
 .scope-item.limit{border-left:3px solid var(--red)}
 .scope-item.spec{border-left:3px solid var(--green)}
-.scope-item .t{font-size:13px;font-weight:700;color:var(--text);margin-bottom:4px}
-.scope-item .d{font-size:13px;color:var(--muted);line-height:1.5}
+.scope-item .t{font-size:17px;font-weight:700;color:var(--text);margin-bottom:4px}
+.scope-item .d{font-size:17px;color:var(--muted);line-height:1.5}
 
 /* ===== TEORIA SLIDES (6,7,8) shared calc layout ===== */
 .theory-wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px;flex:1;min-height:0}
 .eq-panel{display:flex;flex-direction:column;gap:12px;overflow-y:auto}
 .eq-box{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:14px 18px}
-.eq-formula{font-family:var(--font-mono);font-size:18px;color:var(--amber);text-align:center;padding:6px 0}
-.eq-note{font-size:13px;color:var(--muted);line-height:1.5;margin-top:4px}
+.eq-formula{font-family:var(--font-mono);font-size:23px;color:var(--amber);text-align:center;padding:6px 0}
+.eq-note{font-size:17px;color:var(--muted);line-height:1.5;margin-top:4px}
 .interact-panel{display:flex;flex-direction:column;gap:12px}
 .slider-card{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:14px}
-.sl-label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
-.sl-val{font-size:26px;font-weight:700;font-family:var(--font-title);margin-bottom:6px}
-.sl-unit{font-size:13px;color:var(--muted);margin-left:4px;font-weight:400}
+.sl-label{font-size:16px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.sl-val{font-size:34px;font-weight:700;font-family:var(--font-title);margin-bottom:6px}
+.sl-unit{font-size:17px;color:var(--muted);margin-left:4px;font-weight:400}
 .sl-range{width:100%;accent-color:var(--amber)}
 .result-panel{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:16px;flex:1}
-.rp-title{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px}
+.rp-title{font-size:16px;color:var(--muted);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px}
 .rp-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border)}
 .rp-row:last-child{border-bottom:none}
-.rp-name{font-size:14px;color:var(--text)}
-.rp-value{font-size:19px;font-weight:700;font-family:var(--font-title)}
-.status-line{margin-top:10px;padding:9px;border-radius:8px;text-align:center;font-size:13px;font-weight:700}
+.rp-name{font-size:18px;color:var(--text)}
+.rp-value{font-size:25px;font-weight:700;font-family:var(--font-title)}
+.status-line{margin-top:10px;padding:9px;border-radius:8px;text-align:center;font-size:17px;font-weight:700}
 
 /* ===== SLIDE 8 chart ===== */
 .chart-row{display:flex;gap:14px;flex:1;min-height:0;align-items:stretch}
@@ -129,29 +129,29 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
 /* ===== SLIDE 9 circuito ===== */
 #circuit-canvas{width:100%;flex:1;display:block;border-radius:10px;background:var(--bg3);border:1px solid var(--border)}
 .circ-controls{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;align-items:center}
-.circ-status{font-size:13px;color:var(--muted);margin-left:auto;font-family:var(--font-mono)}
+.circ-status{font-size:17px;color:var(--muted);margin-left:auto;font-family:var(--font-mono)}
 
 /* ===== SLIDE 10 procedimiento ===== */
 .proc-list{display:flex;flex-direction:column;gap:10px;flex:1;overflow-y:auto}
 .proc-item{display:flex;gap:14px;background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:12px 16px;align-items:flex-start}
-.proc-num{width:26px;height:26px;border-radius:50%;background:#f5a62322;color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:700;font-family:var(--font-title);flex-shrink:0;font-size:13px}
-.proc-body .t{font-size:14px;font-weight:700;color:var(--text);margin-bottom:3px}
-.proc-body .d{font-size:13px;color:var(--muted);line-height:1.5}
+.proc-num{width:26px;height:26px;border-radius:50%;background:#f5a62322;color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:700;font-family:var(--font-title);flex-shrink:0;font-size:17px}
+.proc-body .t{font-size:18px;font-weight:700;color:var(--text);margin-bottom:3px}
+.proc-body .d{font-size:17px;color:var(--muted);line-height:1.5}
 
 /* ===== SLIDE 11 ensayos ===== */
 .ens-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex:1;min-height:0;overflow-y:auto}
 .ens-card{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:16px}
-.ens-tag{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;margin-bottom:6px;font-family:var(--font-title)}
-.ens-title{font-size:16px;font-weight:700;color:var(--text);margin-bottom:8px;font-family:var(--font-title)}
-.ens-desc{font-size:13px;color:var(--muted);line-height:1.6}
+.ens-tag{font-size:14px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;margin-bottom:6px;font-family:var(--font-title)}
+.ens-title{font-size:21px;font-weight:700;color:var(--text);margin-bottom:8px;font-family:var(--font-title)}
+.ens-desc{font-size:17px;color:var(--muted);line-height:1.6}
 .ens-desc b{color:var(--text)}
 
 /* ===== SLIDE 12 cierre ===== */
-#s12 .slide-title{font-size:36px}
+
 .close-list{display:flex;flex-direction:column;gap:10px;flex:1;overflow-y:auto}
-#s12 .close-item{background:var(--bg3);border-left:3px solid var(--amber);padding:16px 20px;border-radius:0 10px 10px 0;font-size:18px;color:var(--text);line-height:1.55}
+#s12 .close-item{background:var(--bg3);border-left:3px solid var(--amber);padding:16px 20px;border-radius:0 10px 10px 0;font-size:23px;color:var(--text);line-height:1.55}
 .close-item strong{color:var(--amber)}
-#s12 .close-footer{text-align:center;font-size:14px;color:var(--muted);margin-top:12px;font-family:var(--font-mono)}
+#s12 .close-footer{text-align:center;font-size:18px;color:var(--muted);margin-top:12px;font-family:var(--font-mono)}
 
 ::-webkit-scrollbar{width:5px}
 ::-webkit-scrollbar-track{background:transparent}
@@ -160,18 +160,20 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
 @media (max-width:768px){
   html,body{overflow:hidden;touch-action:pan-y}
   .slide{padding:18px 16px 14px;overflow-y:auto;-webkit-overflow-scrolling:touch}
-  .slide-title{font-size:20px;margin-bottom:12px}
-  #s12 .slide-title{font-size:25px}
-  #s12 .close-item{font-size:16px;padding:14px 16px}
-  .slide-tag{font-size:10px;margin-bottom:6px}
+  .slide-title{font-size:26px;margin-bottom:12px}
+  #s12 .slide-title{font-size:32px}
+  #s12 .close-item{font-size:21px;padding:14px 16px}
+  .slide-tag{font-size:13px;margin-bottom:6px}
   .prob-grid,.obj-grid,.scope-grid,.theory-wrap,.ens-grid{grid-template-columns:1fr}
   .obj-general{grid-column:span 1}
   .ante-grid{grid-template-columns:1fr 1fr}
   .chart-row{flex-direction:column}
   .chart-side{width:100%;flex-direction:row;flex-wrap:wrap}
   #navbar{padding-left:10px;padding-right:10px}
-  .nav-btn{padding:6px 12px;font-size:13px}
+  .nav-btn{padding:6px 12px;font-size:17px}
 }
+#circuit-canvas{max-height:calc(100vh - 270px);width:auto!important;max-width:100%;margin:0 auto}
+@media (max-height:800px){.slide{padding:18px 40px}.slide-title{margin-bottom:8px!important}.proc-list{gap:6px}.proc-item{padding:7px 14px}.ante-card{padding:9px}.ante-grid{gap:8px}}
 </style>
 
 <div id="app">
@@ -188,21 +190,12 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
         <p class="slide-tag">Planteamiento del problema</p>
         <h2 class="slide-title">¿Por qué esta lámpara?</h2>
         <div class="prob-wrap">
-          <div class="prob-context">
-            <div class="prob-eyebrow">Contexto</div>
-            <div class="prob-body">La iluminación localizada es una necesidad concreta durante una interrupción del suministro eléctrico. Un generador manual deja de entregar energía apenas se detiene el accionamiento — incorporar almacenamiento capacitivo puede prolongar el encendido, pero introduce límites de tensión, pérdidas y cambios de brillo que hay que medir, no suponer.</div>
-          </div>
+          <div class="prob-context"><div class="prob-eyebrow">Contexto</div><div class="prob-body">Sin suministro eléctrico puede requerirse una luz localizada de corta duración. Un generador manual entrega energía solo mientras se acciona: su salida varía con el movimiento y desaparece al detenerlo. El almacenamiento capacitivo permite estudiar la continuidad de esa pequeña carga, aunque la energía es limitada y el brillo disminuye durante la descarga.</div></div>
           <div class="prob-grid">
-            <div class="prob-card">
-              <div class="k">El problema</div>
-              <div class="v">Determinar cuánta energía puede acumular el prototipo y cómo se entrega a una carga, con un montaje de baja tensión construible con protoboard e instrumentos accesibles.</div>
-            </div>
-            <div class="prob-card">
-              <div class="k">Por qué importa</div>
-              <div class="v">El dispositivo será un <b>demostrador</b> de iluminación localizada — su utilidad se evalúa mediante ensayos y mediciones reproducibles, no mediante una autonomía supuesta.</div>
-            </div>
+            <div class="prob-card"><div class="k">El problema experimental</div><div class="v">Determinar cómo cambian la energía almacenada y el tiempo de iluminación al modificar la capacitancia, con el mismo voltaje inicial y la misma carga.</div></div>
+            <div class="prob-card"><div class="k">Cómo se estudia</div><div class="v">Capacitores electrolíticos y resistencias en protoboard, medidos con multímetro y video; sin sensores de torque ni estimación de eficiencia mecánica.</div></div>
           </div>
-          <div class="prob-question"><strong>Pregunta de investigación:</strong> ¿cómo influyen el tiempo de accionamiento manual y la carga conectada en la energía almacenada y en la duración de la descarga de un prototipo de iluminación con almacenamiento capacitivo?</div>
+          <div class="prob-question"><strong>Pregunta de investigación:</strong> ¿cómo influye la capacitancia en la energía almacenada y en el tiempo de iluminación de un prototipo de microgeneración eléctrica manual a pequeña escala?</div>
         </div>
       </div>
 
@@ -218,14 +211,11 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
         <p class="slide-tag">Propósito del estudio</p>
         <h2 class="slide-title">Objetivos</h2>
         <div class="obj-grid">
-          <div class="obj-general">
-            <div class="obj-num amber">🎯 Objetivo general</div>
-            <div class="obj-text" style="font-size:16px">Desarrollar y evaluar un prototipo de iluminación de emergencia de accionamiento manual con almacenamiento capacitivo, mediante mediciones de carga, descarga y funcionamiento de un LED.</div>
-          </div>
-          <div class="obj-card"><div class="obj-num">OE 1</div><div class="obj-text">Integrar un generador manual regulado, un supercapacitor y dos modos de carga eléctrica en una maqueta de baja tensión.</div></div>
-          <div class="obj-card"><div class="obj-num">OE 2</div><div class="obj-text">Determinar la energía neta almacenada tras tres tiempos de accionamiento manual, registrando cadencia y tensión de salida.</div></div>
-          <div class="obj-card"><div class="obj-num">OE 3</div><div class="obj-text">Comparar la descarga sobre resistencias de 100 Ω y 220 Ω con el modelo RC y contrastar las lecturas de los indicadores disponibles.</div></div>
-          <div class="obj-card"><div class="obj-num">OE 4</div><div class="obj-text">Determinar la duración del modo LED hasta un umbral de corriente de 1 mA, documentando las condiciones del ensayo.</div></div>
+          <div class="obj-general"><div class="obj-num amber">🎯 Objetivo general</div><div class="obj-text" style="font-size:21px">Construir y evaluar una maqueta de microgeneración eléctrica manual con almacenamiento capacitivo, comparando la energía almacenada y la duración de la descarga para una aplicación de iluminación breve.</div></div>
+          <div class="obj-card"><div class="obj-num">OE 1</div><div class="obj-text">Integrar un generador manual regulado, un circuito de carga, capacitores y un LED en un montaje de baja tensión.</div></div>
+          <div class="obj-card"><div class="obj-num">OE 2</div><div class="obj-text">Comparar un capacitor de 10 000 µF y dos iguales en paralelo (20 000 µF), a un mismo voltaje inicial.</div></div>
+          <div class="obj-card"><div class="obj-num">OE 3</div><div class="obj-text">Medir voltajes y tiempos de descarga sobre una resistencia y contrastarlos con el modelo RC.</div></div>
+          <div class="obj-card"><div class="obj-num">OE 4</div><div class="obj-text">Analizar cualitativamente la iluminación del LED durante la descarga, identificando variaciones perceptibles de intensidad.</div></div>
         </div>
       </div>
 
@@ -235,14 +225,14 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
         <h2 class="slide-title">Alcance y limitaciones</h2>
         <div class="scope-grid">
           <div class="scope-col">
-            <div class="scope-item spec"><div class="t">✅ Alcance</div><div class="d">Prototipo de mesa con LED blanco de baja potencia y supercapacitor de referencia de 1,5 F. Circuito seleccionable: iluminación o descarga resistiva.</div></div>
-            <div class="scope-item spec"><div class="t">✅ Se registrará</div><div class="d">Voltaje, tiempo, resistencia y cadencia manual; se calcularán corriente y energía. Evidencia principal: el montaje físico, complementado con simulación RC.</div></div>
-            <div class="scope-item spec"><div class="t">🚫 Fuera de alcance</div><div class="d">No incluye carga de teléfonos ni alimentación de aparatos domésticos.</div></div>
+            <div class="scope-item spec"><div class="t">✅ Alcance</div><div class="d">Entrada regulada de 5 V, dos configuraciones de capacitancia y dos cargas: resistencia de 1 kΩ o LED blanco con 470 Ω.</div></div>
+            <div class="scope-item spec"><div class="t">✅ Método</div><div class="d">Caracterización con fuente estable y luego ensayos integrados con accionamiento manual. Selección manual de carga y descarga.</div></div>
+            <div class="scope-item spec"><div class="t">🚫 Fuera de alcance</div><div class="d">Encendido automático ante un corte, pruebas a 9 y 12 V, conexión en serie, tres ramales LED y medición de iluminancia.</div></div>
           </div>
           <div class="scope-col">
-            <div class="scope-item limit"><div class="t">⚠ Cadencia manual variable</div><div class="d">La salida regulada puede caer si el esfuerzo del operador es insuficiente.</div></div>
-            <div class="scope-item limit"><div class="t">⚠ Sin medición de torque/velocidad</div><div class="d">No se determinará eficiencia mecánico-eléctrica del sistema.</div></div>
-            <div class="scope-item limit"><div class="t">⚠ El umbral de 1 mA es un criterio eléctrico</div><div class="d">No certifica iluminación útil. El dispositivo no sustituye una luminaria de emergencia certificada.</div></div>
+            <div class="scope-item limit"><div class="t">⚠ Cadencia y regulación</div><div class="d">El giro de la manivela y la regulación real del generador afectan la carga.</div></div>
+            <div class="scope-item limit"><div class="t">⚠ Componentes reales vs. modelo</div><div class="d">Tolerancia y fuga de capacitores, caída del diodo y características del LED. C solo se mide si el multímetro lo permite; el transitorio se registra en video.</div></div>
+            <div class="scope-item limit"><div class="t">⚠ Umbral de 1 mA</div><div class="d">Es un criterio eléctrico, no garantiza iluminancia útil. No se calcula eficiencia mecánico-eléctrica ni se extrapola a una luminaria comercial.</div></div>
           </div>
         </div>
       </div>
@@ -253,31 +243,17 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
         <h2 class="slide-title" style="margin-bottom:10px">Inducción, Ohm y potencia</h2>
         <div class="theory-wrap">
           <div class="eq-panel">
-            <div class="eq-box">
-              <div class="eq-formula">ε = -N·dΦ/dt &nbsp;&nbsp;·&nbsp;&nbsp; E = kₑ·ω</div>
-              <div class="eq-note">La variación del flujo magnético en el devanado induce una fem. En una máquina DC con imanes permanentes, la tensión interna depende de la velocidad angular ω (maxon, 2024). El regulador limita la salida a 5 V — por eso esa tensión no es una medición directa de E–ω.</div>
-            </div>
-            <div class="eq-box">
-              <div class="eq-formula">I = Vᵣ / R &nbsp;&nbsp;·&nbsp;&nbsp; P = Vᵣ² / R</div>
-              <div class="eq-note">Ley de Ohm y potencia disipada — permiten dimensionar R1 (limitador de corriente de carga) y estimar corriente a partir de una caída de tensión. Juega con los sliders para ver el punto de diseño real del circuito →</div>
-            </div>
+            <div class="eq-box"><div class="eq-formula">ε = −N·dΦ/dt &nbsp;·&nbsp; E = kₑ·ω</div><div class="eq-note">La variación del flujo magnético en los devanados induce una fem (Faraday). En una máquina DC de imanes permanentes, la tensión interna crece con la velocidad de giro (maxon, 2024). La salida regulada de 5 V no permite comprobar E = kₑω: se usa para alimentar el circuito de forma controlada.</div></div>
+            <div class="eq-box"><div class="eq-formula">I = V<sub>R</sub>/R &nbsp;·&nbsp; P<sub>R</sub> = V<sub>R</sub>²/R</div><div class="eq-note">La corriente del LED se obtiene de la caída en R2 (470 Ω medida). Con V<sub>R</sub> = 1,50 V, I = 3,19 mA; el valor real depende de la caída del LED. Prueba los sliders →</div></div>
           </div>
           <div class="interact-panel">
-            <div class="slider-card">
-              <div class="sl-label">Tensión regulada V</div>
-              <div class="sl-val amber" id="ohm-v">5.10<span class="sl-unit">V</span></div>
-              <input type="range" class="sl-range" id="ohm-v-input" min="0.5" max="5.5" step="0.1" value="5.1">
-            </div>
-            <div class="slider-card">
-              <div class="sl-label">Resistencia R1</div>
-              <div class="sl-val blue" id="ohm-r">47<span class="sl-unit">Ω</span></div>
-              <input type="range" class="sl-range" style="accent-color:var(--blue)" id="ohm-r-input" min="10" max="200" step="1" value="47">
-            </div>
+            <div class="slider-card"><div class="sl-label">Caída medida V<sub>R</sub></div><div class="sl-val amber" id="ohm-v">1.50<span class="sl-unit">V</span></div><input type="range" class="sl-range" id="ohm-v-input" min="0.1" max="3" step="0.05" value="1.5"></div>
+            <div class="slider-card"><div class="sl-label">Resistencia R2</div><div class="sl-val blue" id="ohm-r">470<span class="sl-unit">Ω</span></div><input type="range" class="sl-range" style="accent-color:var(--blue)" id="ohm-r-input" min="100" max="1000" step="10" value="470"></div>
             <div class="result-panel">
               <div class="rp-title">Resultado en vivo</div>
-              <div class="rp-row"><span class="rp-name">Corriente I</span><span class="rp-value amber" id="ohm-i">0.109 A</span></div>
-              <div class="rp-row"><span class="rp-name">Potencia P</span><span class="rp-value blue" id="ohm-p">0.553 W</span></div>
-              <div class="rp-row"><span class="rp-name">R1 instalada (referencia)</span><span class="rp-value" style="font-size:14px;color:var(--muted)">2 W</span></div>
+              <div class="rp-row"><span class="rp-name">Corriente I</span><span class="rp-value amber" id="ohm-i">3.19 mA</span></div>
+              <div class="rp-row"><span class="rp-name">Potencia P<sub>R</sub></span><span class="rp-value blue" id="ohm-p">4.8 mW</span></div>
+              <div class="rp-row"><span class="rp-name">Potencia nominal de R2</span><span class="rp-value" style="font-size:18px;color:var(--muted)">½ W</span></div>
               <div class="status-line" id="ohm-status">—</div>
             </div>
           </div>
@@ -287,38 +263,17 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
       <!-- SLIDE 7 — TEORÍA: ENERGÍA CAPACITIVA -->
       <div class="slide" id="s7">
         <p class="slide-tag">Marco teórico · parte 2</p>
-        <h2 class="slide-title" style="margin-bottom:10px">Almacenamiento capacitivo</h2>
+        <h2 class="slide-title" style="margin-bottom:10px">Capacitancia y energía</h2>
         <div class="theory-wrap">
           <div class="eq-panel">
-            <div class="eq-box">
-              <div class="eq-formula">ΔEc = ½ · C · (Vf² − Vi²)</div>
-              <div class="eq-note">El incremento de energía se calcula con los voltajes antes (Vi) y después (Vf) de la carga. C está en faradios, ΔEc en julios.</div>
-            </div>
-            <div class="eq-box">
-              <div class="eq-note" style="margin-top:0">Referencia de componente: Eaton PHV-5R4V155-R — 1,5 F, 5,4 V, ESR ≈ 0,16 Ω a 100 Hz (Eaton, 2024). No se asume que un componente equivalente de igual capacitancia tenga el mismo desempeño real: hay tolerancia, fuga y resistencia serie a considerar.</div>
-            </div>
+            <div class="eq-box"><div class="eq-formula">C<sub>eq</sub> = C1 + C2 &nbsp;·&nbsp; E<sub>c</sub> = ½·C<sub>eq</sub>·V<sub>c</sub>²</div><div class="eq-note">En paralelo las capacitancias se suman. 10 000 µF = 0,01 F; dos en paralelo = 0,02 F. Si el voltaje inicial no es cero: ΔE<sub>c</sub> = ½C(V<sub>f</sub>² − V<sub>i</sub>²).</div></div>
+            <div class="eq-box"><div class="eq-note" style="margin-top:0">A 4,50 V las energías nominales son <b>0,10125 J</b> (C1) y <b>0,20250 J</b> (C1 + C2). Son cálculos de dimensionamiento, no resultados de laboratorio: hay tolerancia y fuga de los capacitores.</div></div>
           </div>
           <div class="interact-panel">
-            <div class="slider-card">
-              <div class="sl-label">Voltaje inicial Vi</div>
-              <div class="sl-val amber" id="cap-vi">0.10<span class="sl-unit">V</span></div>
-              <input type="range" class="sl-range" id="cap-vi-input" min="0" max="2" step="0.05" value="0.1">
-            </div>
-            <div class="slider-card">
-              <div class="sl-label">Voltaje final Vf</div>
-              <div class="sl-val violet" id="cap-vf">4.30<span class="sl-unit">V</span></div>
-              <input type="range" class="sl-range" style="accent-color:var(--violet)" id="cap-vf-input" min="0" max="5.4" step="0.05" value="4.3">
-            </div>
-            <div class="slider-card">
-              <div class="sl-label">Capacitancia C</div>
-              <div class="sl-val blue" id="cap-c">1.50<span class="sl-unit">F</span></div>
-              <input type="range" class="sl-range" style="accent-color:var(--blue)" id="cap-c-input" min="1" max="2" step="0.05" value="1.5">
-            </div>
-            <div class="result-panel">
-              <div class="rp-title">Energía almacenada</div>
-              <div class="rp-row"><span class="rp-name">ΔEc</span><span class="rp-value amber" id="cap-e">13.83 J</span></div>
-              <div class="status-line badge-blue" id="cap-status" style="color:var(--blue)">≈ tiempo de accionamiento requerido</div>
-            </div>
+            <div class="slider-card"><div class="sl-label">Voltaje inicial V<sub>i</sub></div><div class="sl-val amber" id="cap-vi">0.00<span class="sl-unit">V</span></div><input type="range" class="sl-range" id="cap-vi-input" min="0" max="2" step="0.05" value="0"></div>
+            <div class="slider-card"><div class="sl-label">Voltaje final V<sub>f</sub></div><div class="sl-val violet" id="cap-vf">4.50<span class="sl-unit">V</span></div><input type="range" class="sl-range" style="accent-color:var(--violet)" id="cap-vf-input" min="0" max="5" step="0.05" value="4.5"></div>
+            <div class="slider-card"><div class="sl-label">Capacitancia (C1 sola / C1 + C2)</div><div class="sl-val blue" id="cap-c">10000<span class="sl-unit">µF</span></div><input type="range" class="sl-range" style="accent-color:var(--blue)" id="cap-c-input" min="10000" max="20000" step="10000" value="10000"></div>
+            <div class="result-panel"><div class="rp-title">Energía almacenada</div><div class="rp-row"><span class="rp-name">ΔE<sub>c</sub></span><span class="rp-value amber" id="cap-e">0.10125 J</span></div><div class="status-line badge-blue" id="cap-status" style="color:var(--blue)">Duplicar C duplica la energía al mismo voltaje</div></div>
           </div>
         </div>
       </div>
@@ -331,34 +286,42 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
           <canvas id="rc-canvas"></canvas>
           <div class="chart-side">
             <div class="eq-box" style="padding:10px 12px">
-              <div class="eq-formula" style="font-size:14px">Vc(t)=V₀e^(-t/RC)</div>
-              <div class="eq-formula" style="font-size:14px;margin-top:4px">τ = RC</div>
+              <div class="eq-formula" style="font-size:18px">Vc(t)=V₀e^(-t/RC)</div>
+              <div class="eq-formula" style="font-size:18px;margin-top:4px">τ = RC</div>
             </div>
             <div class="slider-card">
-              <div class="sl-label">Resistencia de descarga</div>
+              <div class="sl-label">Capacitancia (R = 1 kΩ)</div>
               <div style="display:flex;gap:6px;margin-top:4px">
-                <button class="btn primary" id="rc-100-btn" style="flex:1;font-size:12px;padding:6px">100 Ω</button>
-                <button class="btn" id="rc-220-btn" style="flex:1;font-size:12px;padding:6px">220 Ω</button>
+                <button class="btn primary" id="rc-100-btn" style="flex:1;font-size:16px;padding:6px">10 000 µF</button>
+                <button class="btn" id="rc-220-btn" style="flex:1;font-size:16px;padding:6px">20 000 µF</button>
               </div>
             </div>
             <div class="result-panel" style="padding:12px">
-              <div class="rp-row" style="padding:5px 0"><span class="rp-name" style="font-size:12px">τ (constante)</span><span class="rp-value amber" id="rc-tau" style="font-size:16px">150 s</span></div>
-              <div class="rp-row" style="padding:5px 0;border-bottom:none"><span class="rp-name" style="font-size:12px">3τ (≈ descarga total)</span><span class="rp-value" style="font-size:16px" id="rc-3tau">450 s</span></div>
+              <div class="rp-row" style="padding:5px 0"><span class="rp-name" style="font-size:16px">τ (constante)</span><span class="rp-value amber" id="rc-tau" style="font-size:21px">150 s</span></div>
+              <div class="rp-row" style="padding:5px 0;border-bottom:none"><span class="rp-name" style="font-size:16px">3τ (Prueba B)</span><span class="rp-value" style="font-size:21px" id="rc-3tau">450 s</span></div>
             </div>
-            <button class="btn primary" id="rc-play-btn" style="font-size:13px">▶ Reproducir descarga</button>
+            <button class="btn primary" id="rc-play-btn" style="font-size:17px">▶ Reproducir descarga</button>
           </div>
         </div>
+      </div>
+
+      <!-- SLIDE MATERIALES -->
+      <div class="slide" id="smat">
+        <p class="slide-tag">Materiales y métodos · Tabla 1</p>
+        <h2 class="slide-title" style="margin-bottom:10px">Materiales e instrumentos</h2>
+        <div class="ante-grid" id="mat-grid" style="grid-template-columns:repeat(4,1fr)"></div>
       </div>
 
       <!-- SLIDE 9 — CIRCUITO ANIMADO -->
       <div class="slide" id="s9">
         <p class="slide-tag">Diseño del circuito</p>
-        <h2 class="slide-title" style="margin-bottom:10px">Carga, capacitor y salida</h2>
+        <h2 class="slide-title" style="margin-bottom:10px">Figura 1 · Circuito con selección de carga y descarga</h2>
         <canvas id="circuit-canvas"></canvas>
         <div class="circ-controls">
           <button class="btn primary" id="circ-charge-btn">🔄 Girar manivela (cargar)</button>
           <button class="btn blue-btn" id="circ-led-btn">💡 Modo LED</button>
-          <button class="btn" id="circ-r3-btn">🔥 Modo R3 (descarga)</button>
+          <button class="btn" id="circ-r3-btn">⚡ Descarga RC (R3)</button>
+          <button class="btn" id="circ-c2-btn">➕ Añadir C2 (J1)</button>
           <button class="btn" id="circ-reset-btn">↺ Reiniciar</button>
           <span class="circ-status" id="circ-status">Vc = 0.00 V · en reposo</span>
         </div>
@@ -379,15 +342,9 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
       </div>
 
       <!-- SLIDE 12 — CIERRE -->
-      <div class="slide" id="s12">
-        <p class="slide-tag">Cierre del avance</p>
-        <h2 class="slide-title">Conclusiones</h2>
-        <div class="close-list">
-          <div class="close-item"><strong>El prototipo integra:</strong> generación manual, almacenamiento capacitivo y una salida seleccionable para iluminación o descarga resistiva.</div>
-          <div class="close-item"><strong>La evaluación se basará en:</strong> mediciones de carga, energía almacenada, descarga RC y duración del modo LED.</div>
-          <div class="close-item"><strong>Este trabajo es un avance de diseño:</strong> las tablas, gráficas y conclusiones finales se elaborarán después de ejecutar los ensayos A–D.</div>
-        </div>
-        <div class="close-footer">UTP · Fundamentos de Electromagnetismo · Grupo 4 · Sección 43022</div>
+      <div class="slide" id="s12" style="align-items:center;justify-content:center;text-align:center">
+        <h2 class="slide-title" style="font-size:96px;margin:0">¡Gracias!</h2>
+        <div class="close-footer" style="margin-top:24px">UTP · Fundamentos de Electromagnetismo · Grupo 4 · Sección 43022</div>
       </div>
 
     </div>
@@ -405,7 +362,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);font-famil
 // ============================================================
 // NAVIGATION
 // ============================================================
-const TOTAL=12; let current=0;
+const TOTAL=13; let current=0;
 const track=document.getElementById('track');
 const navDots=document.getElementById('nav-dots');
 const navInfo=document.getElementById('nav-info');
@@ -478,19 +435,19 @@ document.addEventListener('keydown',e=>{
     ctx.beginPath(); ctx.arc(Math.cos(ca)*20,Math.sin(ca)*20,4,0,Math.PI*2); ctx.fillStyle='#c9852b'; ctx.fill();
     ctx.restore();
     ctx.fillStyle='#9a8cf2'; ctx.font='bold 10px JetBrains Mono, monospace'; ctx.textAlign='center';
-    ctx.fillText('C1 · 1.5 F',lx,ly+46);
+    ctx.fillText('C1 · 10 000 µF',lx,ly+46);
 
     ctx.fillStyle='rgba(6,7,11,0.38)'; ctx.fillRect(0,0,BW,BH);
     ctx.textAlign='center';
     ctx.font='bold 12px Chakra Petch,sans-serif'; ctx.fillStyle='#f5a623';
     ctx.fillText('UNIVERSIDAD TECNOLÓGICA DEL PERÚ · FUNDAMENTOS DE ELECTROMAGNETISMO',lx,34);
     ctx.fillStyle='#f5a623'; ctx.fillRect(lx-110,44,220,2);
-    ctx.font='bold 24px Chakra Petch,sans-serif'; ctx.fillStyle='#f6f3ec';
-    ctx.fillText('Lámpara de emergencia de accionamiento manual',lx,76);
-    ctx.font='bold 24px Chakra Petch,sans-serif'; ctx.fillStyle='#f5a623';
-    ctx.fillText('con almacenamiento capacitivo',lx,104);
+    ctx.font='bold 19px Chakra Petch,sans-serif'; ctx.fillStyle='#f6f3ec';
+    ctx.fillText('Construcción y evaluación de un prototipo de microgeneración',lx,74);
+    ctx.fillStyle='#f5a623'; ctx.fillText('eléctrica manual basado en inducción electromagnética',lx,98);
+    ctx.fillText('para iluminación de respaldo',lx,122);
     ctx.font='13px Manrope,sans-serif'; ctx.fillStyle='#cfcabb';
-    ctx.fillText('Avance de diseño y método experimental — Grupo 4 · Sección 43022',lx,128);
+    ctx.fillText('Avance de semana 8 — Grupo 4 · Sección 43022 · Docente: Cristofher Victor Vivas Palomares',lx,146);
 
     const authors=['Blanco Bances, Juan Carlos','Chávez Tacilla, Vanesa Anayeli','Cilloniz Serván, Giancarlo','Toribio Blas, Kenyo Scott'];
     ctx.font='bold 11px Manrope,sans-serif';
@@ -505,7 +462,7 @@ document.addEventListener('keydown',e=>{
       bx+=bw+gap;
     });
     ctx.textAlign='center'; ctx.font='11px Manrope,sans-serif'; ctx.fillStyle='#9a9484';
-    ctx.fillText('Curso: Fundamentos de Electromagnetismo — UTP 2026',lx,396);
+    ctx.fillText('Fundamentos de Electromagnetismo — UTP 2026',lx,396);
 
     ctx.restore();
     t+=0.016;
@@ -519,11 +476,11 @@ document.addEventListener('keydown',e=>{
 // ============================================================
 (function(){
   const anteData=[
-    {flag:'India · 2013',auth:'Anand & Nagaraj',desc:'Generación por manivela/bicicleta con almacenamiento en supercapacitores, con limitación de corriente y acondicionamiento de tensión. Sustenta separar generación, almacenamiento y carga.'},
-    {flag:'Perú · 2026',auth:'Ponce León',desc:'Bicicleta estática generadora para cargas pequeñas, incluida iluminación LED. Aquí se retoma el esfuerzo físico → generación, pero la evaluación se centra en mediciones eléctricas y descarga capacitiva.'},
-    {flag:'PUCP · 2014',auth:'Queccara Castilla',desc:'Sistema de cosecha de energía con linterna de manivela y almacenamiento en batería. Orienta la integración mecánica del generador de este proyecto.'},
-    {flag:'UNCP · 2023',auth:'Alfaro Gutiérrez',desc:'Máquina elíptica para generación eléctrica domiciliaria con imanes permanentes. Antecedente de aprovechamiento del movimiento humano, a otra escala y almacenamiento.'},
-    {flag:'U. de Lima · 2022',auth:'Abraham Hurtado & Lujan Escalante',desc:'Prefactibilidad de dispositivos de generación y almacenamiento integrados a bicicletas. Aporte contextual: no valida el circuito ni la autonomía de este prototipo.'},
+    {flag:'Polonia · 2024',auth:'Gołąbek & Strankowski',desc:'Revisión de tecnologías de aprovechamiento del movimiento humano para dispositivos de baja potencia. Subraya la necesidad de almacenamiento intermedio por la intermitencia de la fuente.'},
+    {flag:'Colombia · 2026',auth:'Ponce León',desc:'Bicicleta estática generadora para cargas de baja potencia, incluida iluminación LED. Se retoma su enfoque didáctico, con mediciones centradas en almacenamiento y descarga.'},
+    {flag:'Australia · 2024',auth:'Subasinghage & Gunawardane',desc:'Supercapacitores en sistemas de energy harvesting: almacenan energía de fuentes de baja potencia y la entregan a cargas electrónicas. Útil para aplicaciones de respaldo.'},
+    {flag:'UNCP · 2023',auth:'Alfaro Gutierrez',desc:'Máquina elíptica con generador de imanes permanentes y mediciones eléctricas. Aprovecha el movimiento humano, pero a otra escala y capacidad.'},
+    {flag:'U. de Lima · 2022',auth:'Abraham Hurtado & Lujan Escalante',desc:'Prefactibilidad de generación y almacenamiento en bicicletas. Aporta contexto de aplicación; no comprueba este circuito ni su tiempo de iluminación.'},
   ];
   const grid=document.getElementById('ante-grid');
   anteData.forEach(a=>{
@@ -539,32 +496,29 @@ document.addEventListener('keydown',e=>{
 (function(){
   const v=document.getElementById('ohm-v-input'), r=document.getElementById('ohm-r-input');
   function upd(){
-    const V=parseFloat(v.value), R=parseFloat(r.value);
-    const I=V/R, P=V*V/R;
+    const V=+v.value, R=+r.value, I=V/R*1000, P=V*V/R*1000;
     document.getElementById('ohm-v').innerHTML=V.toFixed(2)+'<span class="sl-unit">V</span>';
     document.getElementById('ohm-r').innerHTML=Math.round(R)+'<span class="sl-unit">Ω</span>';
-    document.getElementById('ohm-i').textContent=I.toFixed(3)+' A';
-    document.getElementById('ohm-p').textContent=P.toFixed(3)+' W';
-    const st=document.getElementById('ohm-status');
-    if(P>1.8){ st.textContent='⚠ cerca del límite de 2 W — sube R1 o baja V'; st.style.background='#f2564a22'; st.style.color='var(--red)'; st.style.border='1px solid #f2564a55'; }
-    else if(P>1.0){ st.textContent='margen moderado frente al resistor de 2 W'; st.style.background='#f5a62322'; st.style.color='var(--amber)'; st.style.border='1px solid #f5a62355'; }
-    else{ st.textContent='✓ margen térmico amplio frente al resistor de 2 W'; st.style.background='#3ecf8e22'; st.style.color='var(--green)'; st.style.border='1px solid #3ecf8e55'; }
+    document.getElementById('ohm-i').textContent=I.toFixed(2)+' mA';
+    document.getElementById('ohm-p').textContent=P.toFixed(1)+' mW';
+    const st=document.getElementById('ohm-status'), ok=I>1;
+    st.textContent=ok?'✓ por encima del umbral de 1 mA (LED encendido)':'≤ 1 mA: se da por terminado el ensayo';
+    st.style.background=ok?'#3ecf8e22':'#f2564a22'; st.style.color=ok?'var(--green)':'var(--red)'; st.style.border='1px solid '+(ok?'#3ecf8e55':'#f2564a55');
   }
   v.addEventListener('input',upd); r.addEventListener('input',upd); upd();
 })();
 
 // ============================================================
-// SLIDE 7 — CALCULADORA ENERGÍA CAPACITIVA
+// SLIDE 7 — ENERGÍA CAPACITIVA
 // ============================================================
 (function(){
   const vi=document.getElementById('cap-vi-input'), vf=document.getElementById('cap-vf-input'), c=document.getElementById('cap-c-input');
   function upd(){
-    const Vi=parseFloat(vi.value), Vf=parseFloat(vf.value), C=parseFloat(c.value);
-    const E=0.5*C*(Vf*Vf-Vi*Vi);
+    const Vi=+vi.value, Vf=+vf.value, C=+c.value, E=0.5*C/1e6*(Vf*Vf-Vi*Vi);
     document.getElementById('cap-vi').innerHTML=Vi.toFixed(2)+'<span class="sl-unit">V</span>';
     document.getElementById('cap-vf').innerHTML=Vf.toFixed(2)+'<span class="sl-unit">V</span>';
-    document.getElementById('cap-c').innerHTML=C.toFixed(2)+'<span class="sl-unit">F</span>';
-    document.getElementById('cap-e').textContent=E.toFixed(2)+' J';
+    document.getElementById('cap-c').innerHTML=C+'<span class="sl-unit">µF</span>';
+    document.getElementById('cap-e').textContent=E.toFixed(5)+' J';
   }
   [vi,vf,c].forEach(el=>el.addEventListener('input',upd)); upd();
 })();
@@ -574,66 +528,32 @@ document.addEventListener('keydown',e=>{
 // ============================================================
 (function(){
   const cv=document.getElementById('rc-canvas'); const ctx=cv.getContext('2d');
-  const W=680,H=380; cv.width=W; cv.height=H; cv.style.width='100%'; cv.style.height='auto';
-  const C=1.5, V0=4.3; let R=100, playing=false;
-  function vc(tt,Rv){ return V0*Math.exp(-tt/(Rv*C)); }
-  function tToX(tt){ return 56+(tt/1000)*(W-76); }
-  function vToY(vv){ return 30+(1-vv/5)*(H-70); }
-  function cssv(name,fallback){ const s=getComputedStyle(document.documentElement).getPropertyValue(name).trim(); return s||fallback; }
-  function draw(markerT){
-    const textCol=cssv('--text','#eee'), mutedCol=cssv('--muted','#999'), borderCol=cssv('--border','#333'), amberCol=cssv('--amber','#f5a623');
-    ctx.clearRect(0,0,W,H);
-    ctx.strokeStyle=borderCol; ctx.lineWidth=0.5;
-    for(let vv=0; vv<=5; vv++){ const py=vToY(vv); ctx.beginPath();ctx.moveTo(56,py);ctx.lineTo(W-20,py);ctx.stroke();
-      ctx.fillStyle=mutedCol; ctx.font='11px JetBrains Mono,monospace'; ctx.textAlign='right'; ctx.fillText(vv,50,py+3); }
-    for(let tt=0; tt<=1000; tt+=200){ const px=tToX(tt); ctx.beginPath();ctx.moveTo(px,30);ctx.lineTo(px,H-40);ctx.stroke();
-      ctx.fillStyle=mutedCol; ctx.font='11px JetBrains Mono,monospace'; ctx.textAlign='center'; ctx.fillText(tt,px,H-24); }
-    ctx.fillStyle=textCol; ctx.font='12px Manrope,sans-serif'; ctx.textAlign='center';
-    ctx.fillText('tiempo t (s)', (56+W-20)/2, H-6);
-    ctx.save(); ctx.translate(16,(30+H-40)/2); ctx.rotate(-Math.PI/2); ctx.fillText('Vc (V)',0,0); ctx.restore();
-    const otherR=R===100?220:100;
-    ctx.beginPath(); ctx.strokeStyle=mutedCol+'77'; ctx.lineWidth=1.5;
-    let first=true;
-    for(let px=0;px<=W-76;px++){ const tt=(px/(W-76))*1000; const vv=vc(tt,otherR); const py=vToY(vv);
-      if(first){ctx.moveTo(56+px,py);first=false;} else ctx.lineTo(56+px,py); }
-    ctx.stroke();
-    ctx.beginPath(); ctx.strokeStyle=amberCol; ctx.lineWidth=2.5; first=true;
-    for(let px=0;px<=W-76;px++){ const tt=(px/(W-76))*1000; const vv=vc(tt,R); const py=vToY(vv);
-      if(first){ctx.moveTo(56+px,py);first=false;} else ctx.lineTo(56+px,py); }
-    ctx.stroke();
-    const tau=R*C, taux=tToX(tau);
-    ctx.strokeStyle=cssv('--blue','#4fa3ff')+'99'; ctx.setLineDash([4,3]); ctx.lineWidth=1;
-    ctx.beginPath(); ctx.moveTo(taux,30); ctx.lineTo(taux,H-40); ctx.stroke(); ctx.setLineDash([]);
-    ctx.fillStyle=cssv('--blue','#4fa3ff'); ctx.font='bold 11px JetBrains Mono,monospace'; ctx.textAlign='center';
-    ctx.fillText('τ='+tau.toFixed(0)+'s',taux,24);
-    ctx.textAlign='left'; ctx.fillStyle=mutedCol; ctx.font='11px Manrope,sans-serif';
-    ctx.fillText('R='+otherR+'Ω (referencia)',60,44);
-    ctx.fillStyle=amberCol; ctx.font='bold 11px Manrope,sans-serif';
-    ctx.fillText('R='+R+'Ω (activo)',60,60);
-    if(markerT!=null){
-      const mv=vc(markerT,R), mx=tToX(markerT), my=vToY(mv);
-      ctx.beginPath(); ctx.arc(mx,my,5,0,Math.PI*2); ctx.fillStyle=amberCol; ctx.fill();
-      ctx.fillStyle=textCol; ctx.font='bold 12px JetBrains Mono,monospace'; ctx.textAlign='left';
-      ctx.fillText('t='+markerT.toFixed(0)+'s  Vc='+mv.toFixed(2)+'V', Math.min(mx+8,W-150), my-8);
-    }
+  const W=680,H=380,R=1000,V0=4.5,TM=100; cv.width=W; cv.height=H; cv.style.width='100%'; cv.style.height='auto';
+  let C=0.01, playing=false;
+  const vc=(t,c)=>V0*Math.exp(-t/(R*c)), tX=t=>56+(t/TM)*(W-76), vY=v=>30+(1-v/5)*(H-70);
+  const cv_=(n,f)=>getComputedStyle(document.documentElement).getPropertyValue(n).trim()||f;
+  function curve(c,col,w){ctx.beginPath();ctx.strokeStyle=col;ctx.lineWidth=w;for(let px=0;px<=W-76;px++){const t=px/(W-76)*TM;px?ctx.lineTo(56+px,vY(vc(t,c))):ctx.moveTo(56,vY(vc(0,c)));}ctx.stroke();}
+  function draw(mt){
+    const tx=cv_('--text','#eee'),mu=cv_('--muted','#999'),bo=cv_('--border','#333'),am=cv_('--amber','#f5a623'),bl=cv_('--blue','#4fa3ff');
+    ctx.clearRect(0,0,W,H); ctx.strokeStyle=bo; ctx.lineWidth=.5; ctx.font='11px JetBrains Mono,monospace';
+    for(let v=0;v<=5;v++){const y=vY(v);ctx.beginPath();ctx.moveTo(56,y);ctx.lineTo(W-20,y);ctx.stroke();ctx.fillStyle=mu;ctx.textAlign='right';ctx.fillText(v,50,y+3);}
+    for(let t=0;t<=TM;t+=20){const x=tX(t);ctx.beginPath();ctx.moveTo(x,30);ctx.lineTo(x,H-40);ctx.stroke();ctx.fillStyle=mu;ctx.textAlign='center';ctx.fillText(t,x,H-24);}
+    ctx.fillStyle=tx; ctx.font='12px Manrope,sans-serif'; ctx.textAlign='center'; ctx.fillText('tiempo t (s)',(56+W-20)/2,H-6);
+    ctx.save();ctx.translate(16,(30+H-40)/2);ctx.rotate(-Math.PI/2);ctx.fillText('Vc (V)',0,0);ctx.restore();
+    const oc=C===0.01?0.02:0.01; curve(oc,mu+'77',1.5); curve(C,am,2.5);
+    const tau=R*C,x=tX(tau); ctx.strokeStyle=bl+'99'; ctx.setLineDash([4,3]); ctx.lineWidth=1; ctx.beginPath();ctx.moveTo(x,30);ctx.lineTo(x,H-40);ctx.stroke();ctx.setLineDash([]);
+    ctx.fillStyle=bl; ctx.font='bold 11px JetBrains Mono,monospace'; ctx.fillText('τ='+tau.toFixed(0)+'s',x,24);
+    ctx.textAlign='left'; ctx.fillStyle=mu; ctx.font='11px Manrope,sans-serif'; ctx.fillText((oc*1e6)+' µF (referencia)',60,44);
+    ctx.fillStyle=am; ctx.font='bold 11px Manrope,sans-serif'; ctx.fillText((C*1e6)+' µF (activo) · V₀=4,5 V',60,60);
+    if(mt!=null){const mv=vc(mt,C),mx=tX(mt),my=vY(mv);ctx.beginPath();ctx.arc(mx,my,5,0,7);ctx.fillStyle=am;ctx.fill();ctx.fillStyle=tx;ctx.font='bold 12px JetBrains Mono,monospace';ctx.fillText('t='+mt.toFixed(0)+'s  Vc='+mv.toFixed(2)+'V',Math.min(mx+8,W-150),my-8);}
   }
-  function setR(newR){
-    R=newR;
-    document.getElementById('rc-tau').textContent=(R*C).toFixed(0)+' s';
-    document.getElementById('rc-3tau').textContent=(3*R*C).toFixed(0)+' s';
-    document.getElementById('rc-100-btn').className = R===100?'btn primary':'btn';
-    document.getElementById('rc-220-btn').className = R===220?'btn primary':'btn';
-    draw(null);
-  }
-  document.getElementById('rc-100-btn').addEventListener('click',()=>setR(100));
-  document.getElementById('rc-220-btn').addEventListener('click',()=>setR(220));
-  document.getElementById('rc-play-btn').addEventListener('click',()=>{
-    if(playing)return; playing=true; let tt=0; const tau=R*C; const tmax=Math.min(3*tau,1000);
-    function step(){ if(tt>tmax){playing=false; draw(null); return;} draw(tt); tt+=tmax/150; requestAnimationFrame(step); }
-    step();
-  });
-  setR(100);
-  window.addEventListener('resize',()=>draw(null));
+  function setC(c){C=c;document.getElementById('rc-tau').textContent=(R*C).toFixed(0)+' s';document.getElementById('rc-3tau').textContent=(3*R*C).toFixed(0)+' s';
+    document.getElementById('rc-100-btn').className=C===0.01?'btn primary':'btn';document.getElementById('rc-220-btn').className=C===0.02?'btn primary':'btn';draw(null);}
+  document.getElementById('rc-100-btn').addEventListener('click',()=>setC(0.01));
+  document.getElementById('rc-220-btn').addEventListener('click',()=>setC(0.02));
+  document.getElementById('rc-play-btn').addEventListener('click',()=>{if(playing)return;playing=true;let t=0;const tm=3*R*C;
+    (function st(){if(t>tm){playing=false;draw(null);return;}draw(t);t+=tm/150;requestAnimationFrame(st);})();});
+  setC(0.01); window.addEventListener('resize',()=>draw(null));
 })();
 
 // ============================================================
@@ -642,7 +562,7 @@ document.addEventListener('keydown',e=>{
 (function(){
   const cv=document.getElementById('circuit-canvas'); const ctx=cv.getContext('2d');
   const W=900,H=380; cv.width=W; cv.height=H; cv.style.width='100%'; cv.style.height='auto';
-  const C=1.5, R1=47, R2=330, R3=100, VMAX=5.1, ACCEL=40;
+  let C=0.01; const R1=1000, R2=470, R3=1000, VMAX=4.5, ACCEL=5;
   let Vc=0, mode='idle', simT=0;
   const statusEl=document.getElementById('circ-status');
   function cssv(name,fallback){ const s=getComputedStyle(document.documentElement).getPropertyValue(name).trim(); return s||fallback; }
@@ -685,7 +605,7 @@ document.addEventListener('keydown',e=>{
     ctx.fillStyle=muted; ctx.font='10px JetBrains Mono,monospace'; ctx.textAlign='center'; ctx.fillText('D1',239,y-16);
     wire(248,y,268,y);
     ctx.strokeStyle=border; ctx.lineWidth=2; ctx.strokeRect(268,y-9,46,18);
-    ctx.fillStyle=muted; ctx.font='10px JetBrains Mono,monospace'; ctx.fillText('R1 47Ω',291,y-16);
+    ctx.fillStyle=muted; ctx.font='10px JetBrains Mono,monospace'; ctx.fillText('R1 1kΩ',291,y-16);
     wire(314,y,340,y);
     ctx.beginPath(); ctx.arc(344,y,3,0,Math.PI*2); ctx.fillStyle=text; ctx.fill();
     ctx.fillStyle=muted; ctx.fillText('S1',344,y-14);
@@ -702,9 +622,9 @@ document.addEventListener('keydown',e=>{
     const fillH=Math.max(0,(Vc/VMAX)*capH-4);
     ctx.fillStyle=amber+'cc'; ctx.fillRect(capX-capW/2+2,capTop+capH-fillH-2,capW-4,fillH);
     ctx.fillStyle=text; ctx.font='bold 12px JetBrains Mono,monospace'; ctx.textAlign='left';
-    ctx.fillText('C1',capX+capW/2+10,capTop+capH/2-4);
+    ctx.fillText(C>0.015?'C1‖C2':'C1',capX+capW/2+10,capTop+capH/2-4);
     ctx.fillStyle=muted; ctx.font='10px JetBrains Mono,monospace';
-    ctx.fillText('1.5 F',capX+capW/2+10,capTop+capH/2+12);
+    ctx.fillText(C>0.015?'20 000 µF (C1+C2)':'10 000 µF',capX+capW/2+10,capTop+capH/2+12);
     ctx.fillStyle=amber; ctx.font='bold 15px JetBrains Mono,monospace'; ctx.textAlign='center';
     ctx.fillText(Vc.toFixed(2)+' V',capX,capTop-6);
 
@@ -718,7 +638,7 @@ document.addEventListener('keydown',e=>{
     const ledOn=mode==='led';
     const ledBrightness=ledOn?Math.min(1,Vc/2.5):0;
     ctx.strokeStyle=border; ctx.strokeRect(capX+90,101,46,18);
-    ctx.fillStyle=muted; ctx.font='10px JetBrains Mono,monospace'; ctx.textAlign='center'; ctx.fillText('R2 330Ω',capX+113,96);
+    ctx.fillStyle=muted; ctx.font='10px JetBrains Mono,monospace'; ctx.textAlign='center'; ctx.fillText('R2 470Ω',capX+113,96);
     wire(capX+136,110,capX+170,110);
     ctx.save(); ctx.translate(capX+185,110);
     if(ledBrightness>0){ ctx.beginPath(); ctx.arc(0,0,18+ledBrightness*6,0,Math.PI*2); ctx.fillStyle=amber+'33'; ctx.fill(); }
@@ -731,7 +651,7 @@ document.addEventListener('keydown',e=>{
     const r3On=mode==='discharge';
     ctx.strokeStyle=r3On?red:border; ctx.lineWidth=r3On?2.5:2;
     ctx.strokeRect(capX+90,251,46,18);
-    ctx.fillStyle=muted; ctx.font='10px JetBrains Mono,monospace'; ctx.textAlign='center'; ctx.fillText('R3 100Ω',capX+113,246);
+    ctx.fillStyle=muted; ctx.font='10px JetBrains Mono,monospace'; ctx.textAlign='center'; ctx.fillText('R3 1kΩ',capX+113,246);
     wire(capX+136,260,capX+190,260);
     ctx.fillStyle=r3On?red:muted; ctx.font='11px Chakra Petch,sans-serif'; ctx.textAlign='left'; ctx.fillText(r3On?'⚡ descargando':'inactivo',capX+195,264);
   }
@@ -739,12 +659,22 @@ document.addEventListener('keydown',e=>{
   document.getElementById('circ-charge-btn').addEventListener('click',()=>{ mode='charging'; });
   document.getElementById('circ-led-btn').addEventListener('click',()=>{ if(Vc>0.05){ mode='led'; } });
   document.getElementById('circ-r3-btn').addEventListener('click',()=>{ if(Vc>0.02){ mode='discharge'; } });
+  document.getElementById('circ-c2-btn').addEventListener('click',()=>{ C=C>0.015?0.01:0.02; Vc=0; mode='idle'; document.getElementById('circ-c2-btn').textContent=C>0.015?'➖ Quitar C2 (J1)':'➕ Añadir C2 (J1)'; });
   document.getElementById('circ-reset-btn').addEventListener('click',()=>{ Vc=0; mode='idle'; simT=0; });
   setInterval(()=>{
-    const label = mode==='charging'?'cargando (manivela girando)': mode==='led'?'modo LED — iluminando': mode==='discharge'?'descargando sobre R3 100Ω':'en reposo';
-    statusEl.textContent='Vc = '+Vc.toFixed(2)+' V · '+label+' · tiempo ×'+ACCEL+' (simulación acelerada)';
+    const label = mode==='charging'?'cargando (manivela girando)': mode==='led'?'modo LED — iluminando': mode==='discharge'?'descargando sobre R3 (1 kΩ)':'en reposo';
+    statusEl.textContent='Vc = '+Vc.toFixed(2)+' V · '+label+' · tiempo ×'+ACCEL+' (simulación didáctica: el LED real no es una resistencia constante)';
   },120);
   loop();
+})();
+
+// ============================================================
+// MATERIALES
+// ============================================================
+(function(){
+  const M=[['1','Generador manual','Manivela y transmisión; salida regulada 5 V DC, ≥ 20 mA, sin batería interna.'],['1','Fuente estable de prueba','5 V DC; se conecta en lugar del generador, nunca en paralelo.'],['2','Capacitores C1 y C2','Electrolíticos 10 000 µF / 25 V; uno fijo y otro en paralelo.'],['3','Resistencias R1, R3 y R2','R1 y R3: 1 kΩ ½ W (carga y descarga RC). R2: 470 Ω ½ W, limita el LED.'],['2','Diodos 1N5819','D1 instalado y uno de repuesto; banda hacia R1.'],['2','LED blancos 5 mm','Uno instalado y uno de repuesto; ~20 mA nominal.'],['2','Conmutadores S1 y S2','SPDT ON–OFF–ON, ruptura antes de conexión.'],['1 juego','Puente J1 y cables','Puente removible para C2; ~25 cables y terminales aislados.'],['1','Protoboard','Grupos de cinco agujeros; verificar continuidad.'],['1','Multímetro digital','V DC y Ω; capacitancia solo si su rango llega a 10 000–20 000 µF.'],['1','Teléfono con cámara','Cronómetro y video del display.'],['1 juego','Base y herramientas','Base ~30 × 20 cm, habitación de cartón, soportes, alicate y soldador.'],['opc.','Display voltímetro','Alta impedancia; retirarlo en la prueba RC de referencia.']];
+  const g=document.getElementById('mat-grid');
+  M.forEach(m=>{const e=document.createElement('div');e.className='ante-card';e.innerHTML=`<div class="ante-flag">Cant. ${m[0]}</div><div class="ante-auth">${m[1]}</div><div class="ante-desc">${m[2]}</div>`;g.appendChild(e);});
 })();
 
 // ============================================================
@@ -752,12 +682,12 @@ document.addEventListener('keydown',e=>{
 // ============================================================
 (function(){
   const procData=[
-    {t:'Verificación de componentes',d:'Registrar especificaciones y polaridad de C1. Medir resistencias fuera del circuito. Comprobar la salida del generador en vacío y con 47Ω/2W como carga temporal. Elegir una cadencia sostenible (~5V sin superar 5,1V) y anotarla en RPM.'},
-    {t:'Montaje mecánico',d:'Fijar el conjunto de manivela y generador a la base. Evitar que los cables rocen las partes móviles. Protoboard e instrumentos visibles y rotulados.'},
-    {t:'Circuito de carga',d:'Conectar en serie el positivo regulado, D1, R1 y S1 hasta TP2 (banda de D1 hacia C1). Unir los negativos en TP0. Verificar el circuito con S1 abierto y C1 descargado.'},
-    {t:'Selección de carga',d:'Común de S2 a TP2. Una salida a R2 y al ánodo del LED; la otra a R3. La posición central desconecta ambas cargas. Cambiar R3 solo con C1 descargado.'},
-    {t:'Instrumentación',d:'Voltímetro en paralelo entre TP1/TP2 y TP0. En displays de tres hilos, identificar alimentación/común/señal por ficha técnica, no por color. Retirar los displays para la prueba RC principal.'},
-    {t:'Prueba inicial y simulación complementaria',d:'Cargar con S2 en OFF, abrir S1 antes de descargar. Comprobar que C1 conserve tensión y que el LED encienda. Toda simulación se identifica como tal y se contrasta con datos físicos.'},
+    {t:'1. Preparación',d:'Medir R1, R2 y R3 y anotar sus valores. Identificar polaridades, terminales comunes de los conmutadores y la tensión de la fuente. Registrar modelo y resolución del multímetro.'},
+    {t:'2. Montaje de carga',d:'Positivo de entrada → ánodo de D1 → R1 → contacto CARGA de S1. COM de S1 al positivo de C1. Todos los negativos a TP0.'},
+    {t:'3. Banco y selección de cargas',d:'C2 se une a C1 mediante J1. DESCARGA de S1 va al COM de S2; una salida alimenta R2 y el LED, la otra conecta R3 a TP0.'},
+    {t:'4. Validación con fuente estable',d:'Comenzar con C1 solo y S1/S2 en OFF. Aplicar 5 V, seleccionar CARGA, verificar que Vc sube; luego OFF y DESCARGA. Probar primero R3 y después el LED.'},
+    {t:'5. Comprobación estática',d:'Alimentar solo R2 y el LED con la fuente de 5 V. Medir caídas de tensión para comprobar la ley de Ohm y la suma de tensiones.'},
+    {t:'6. Integración mecánica',d:'Sustituir la fuente por el generador regulado. Fijarlo a la base, rotular el sentido de giro, comprobar la tensión con carga, grabar el accionamiento y contar vueltas.'},
   ];
   const pl=document.getElementById('proc-list');
   procData.forEach((p,i)=>{
@@ -772,10 +702,10 @@ document.addEventListener('keydown',e=>{
 // ============================================================
 (function(){
   const ensData=[
-    {tag:'ENSAYO A',color:'amber',title:'Carga',desc:'Descargar C1 con 100Ω hasta Vc≤0,10V. Cerrar S1 y accionar <b>60, 120 o 180 s</b>. Leer Vf a los 2s de abrir S1. <b>3 repeticiones</b> por tiempo, orden alternado. Se calcula ΔEc.'},
-    {tag:'ENSAYO B',color:'blue',title:'Descarga RC',desc:'Cargar C1 a 4,30±0,05V, abrir S1 y seleccionar R3. t=0 al conectar. Registrar Vc cada 15s hasta ≈3τ. <b>3 repeticiones</b> con 100Ω y 3 con 220Ω. Contraste con el modelo RC.'},
-    {tag:'ENSAYO C',color:'green',title:'Iluminación',desc:'Mismo voltaje que B. Medir la caída en R2 y el tiempo hasta VR2/R2 ≤ <b>1 mA</b>. 3 repeticiones, misma habitación y condiciones fotográficas.'},
-    {tag:'ENSAYO D',color:'violet',title:'Indicadores',desc:'Si se adquieren displays, comparar cada uno con el multímetro en ~1, 3 y 4,3 V. Lecturas simultáneas por foto/video. Se reporta ΔV entre instrumentos.'},
+    {tag:'PRUEBA A',color:'amber',title:'Carga controlada',desc:'Fuente de 5 V y S2 en OFF. Registrar Vc cada 5 s durante ≈ 5τ: <b>50 s</b> para C1 y <b>100 s</b> para C1 + C2. <b>3 repeticiones</b> por configuración.'},
+    {tag:'PRUEBA B',color:'blue',title:'Descarga RC',desc:'Partir de V₀ = 4,50 ± 0,05 V y descargar sobre R3. Lecturas cada 2 s hasta 3τ (<b>30 o 60 s</b>). <b>3 repeticiones</b> por capacitancia; comparar con el modelo RC.'},
+    {tag:'PRUEBA C',color:'green',title:'Iluminación',desc:'Mismo V₀, S2 en LUZ. Filmar VR2 y medir el tiempo hasta <b>VR2 ≤ 1 mA × R2</b>. 3 repeticiones por configuración; la incertidumbre incluye la actualización del multímetro.'},
+    {tag:'PRUEBA D',color:'violet',title:'Generación manual',desc:'Reemplazar la fuente por el generador y cargar hasta <b>4,50 V</b>, registrando tiempo y vueltas. Medir Vi y Vf para calcular ΔEc y ejecutar el ensayo de iluminación.'},
   ];
   const eg=document.getElementById('ens-grid');
   ensData.forEach(e=>{
